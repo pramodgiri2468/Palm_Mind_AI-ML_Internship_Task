@@ -1,0 +1,1 @@
+# Palm_Mind_AI-ML_Internship_Task
