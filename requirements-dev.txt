@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest==9.2.0
+httpx==0.29.0
+fakeredis==2.41.0
+reportlab>=4.0
+mypy>=1.10
+ruff>=0.5

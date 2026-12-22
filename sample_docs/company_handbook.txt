@@ -1,0 +1,19 @@
+Acme Robotics - Company Handbook (Sample Document)
+
+About the company
+Acme Robotics was founded in 2015 by Priya Sharma in Kathmandu, Nepal. The company builds small warehouse robots that help shops move boxes safely. Today Acme Robotics has about 120 employees across offices in Kathmandu and Bangalore.
+
+Working hours
+The office is open from 9:00 AM to 6:00 PM, Sunday to Friday. Employees can work remotely up to two days per week after talking to their manager. Core meeting hours are 11:00 AM to 3:00 PM, when everyone should be available.
+
+Leave policy
+Every full-time employee gets 20 days of paid annual leave and 10 days of sick leave per year. Unused annual leave (up to 5 days) can be carried over to the next year. Leave requests should be submitted at least one week in advance through the HR portal.
+
+Internship program
+The ML internship lasts six months. Interns work on real projects such as computer vision for robot navigation and retrieval augmented generation (RAG) for internal documentation search. Interns receive a monthly stipend and a mentor from the engineering team. Strong interns may receive a full-time offer at the end of the program.
+
+Interview process
+The hiring process has three steps: a short take-home assignment, a 45-minute technical interview, and a 30-minute culture-fit conversation with the team lead. Interviews are held online on weekdays between 10:00 AM and 5:00 PM. Candidates can book an interview slot directly through the company assistant.
+
+Contact
+For HR questions, email hr@acme-robotics.example. For technical questions about the internship, email ml-team@acme-robotics.example.
